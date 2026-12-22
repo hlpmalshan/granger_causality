@@ -1,0 +1,24 @@
+"""38T single-thread configuration and isolated outputs/caches."""
+import os
+import sys
+from src.utils.long38_environment import native
+from src.utils.restart38_environment import configure as inherited
+
+ROOT=native('results/experiment_38t_aligned_stationary_basin_mapping')
+CACHE=ROOT/'_cache'
+PROOT=native('results/experiment_38p_em_missing_information_geometry')
+QROOT=native('results/experiment_38q_em_likelihood_alignment_audit')
+RROOT=native('results/experiment_38r_aligned_profile_information_geometry_rerun')
+SROOT=native('results/experiment_38s_aligned_endpoint_stationarity_rerun')
+PARENTS=dict(P=PROOT,Q=QROOT,R_RERUN=RROOT,S_RERUN=SROOT,
+    R=native('results/experiment_38r_aligned_profile_information_geometry'),
+    S=native('results/experiment_38s_aligned_endpoint_stationarity'))
+
+
+def configure():
+    inherited()
+    dependency=str(ROOT/'_dependencies')
+    if dependency in sys.path:sys.path.remove(dependency)
+    sys.path.insert(0,dependency)
+    os.environ['MPLCONFIGDIR']=str(CACHE/'matplotlib')
+    os.environ['NUMBA_CACHE_DIR']=str(CACHE/'numba')
