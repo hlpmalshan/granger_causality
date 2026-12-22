@@ -1,0 +1,14 @@
+# Preserve source bytes for experiment manifests and checkpoint validation.
+/experiments/experiment_34v_regularized_group_horseshoe.py -text
+/experiments/experiment_34w_horseshoe_uq_diagnosis.py -text
+/experiments/experiment_34wb_horseshoe_fixed_point_dynamics.py -text
+/experiments/experiment_34wc_horseshoe_stabilization_validation.py -text
+/experiments/experiment_34wd_anderson_horseshoe_acceleration.py -text
+/experiments/experiment_34we_horseshoe_uq_decomposition.py -text
+/src/ssm/fixed_statistics_sparse_uq.py -text
+/src/ssm/horseshoe_anderson_acceleration.py -text
+/src/ssm/horseshoe_fixed_point_diagnostics.py -text
+/src/ssm/horseshoe_stabilization_validation.py -text
+/src/ssm/horseshoe_uq_diagnostics.py -text
+/src/ssm/sparse_a_priors.py -text
+/src/ssm/vb_sparse_prior_varx_ssm.py -text
