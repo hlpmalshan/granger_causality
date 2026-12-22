@@ -104,6 +104,22 @@
 /experiments/experiment_41u/__main__.py -text
 /experiments/experiment_41v/__init__.py -text
 /experiments/experiment_41v/__main__.py -text
+/experiments/experiment_41w/__init__.py -text
+/experiments/experiment_41w/__main__.py -text
+/experiments/experiment_41w/reporting.py -text
+/experiments/experiment_41w/study.py -text
+/experiments/experiment_41x/__init__.py -text
+/experiments/experiment_41x/__main__.py -text
+/experiments/experiment_41x/reporting.py -text
+/experiments/experiment_41x/study.py -text
+/experiments/experiment_41y/__init__.py -text
+/experiments/experiment_41y/__main__.py -text
+/experiments/experiment_41y/panel.py -text
+/experiments/experiment_41y/reporting.py -text
+/experiments/experiment_41y/study.py -text
+/experiments/experiment_41z/__init__.py -text
+/experiments/experiment_41z/__main__.py -text
+/experiments/experiment_41z/study.py -text
 /experiments/monitor_36d_360100_and_valfix.py -text
 /experiments/monitor_experiment_36c.py -text
 /experiments/repair_38b_oracle_reporting.py -text
@@ -187,6 +203,7 @@
 /src/ssm/vb_fixed_point_data_tangent.py -text
 /src/ssm/vb_fixed_point_tangent.py -text
 /src/stats/adaptive41n.py -text
+/src/stats/adaptive_subspace41z.py -text
 /src/stats/adjoint_krylov.py -text
 /src/stats/adjoint_reporting.py -text
 /src/stats/adjoint_validation.py -text
@@ -285,6 +302,7 @@
 /src/stats/fixed_point_dual_reference.py -text
 /src/stats/fixed_point_jvp_workflow.py -text
 /src/stats/frozen_relevance41p.py -text
+/src/stats/fusion_risk41y.py -text
 /src/stats/fwl40_data.py -text
 /src/stats/fwl40_execution.py -text
 /src/stats/fwl40_jobs.py -text
@@ -397,6 +415,7 @@
 /src/stats/marginal41_study.py -text
 /src/stats/meg_leadfield_qualification.py -text
 /src/stats/meg_leadfield_reporting.py -text
+/src/stats/moment_fusion41w.py -text
 /src/stats/multiscore_audit.py -text
 /src/stats/multiscore_diagnostics.py -text
 /src/stats/multiscore_jobs.py -text
@@ -610,6 +629,7 @@
 /src/stats/structured40h_report.py -text
 /src/stats/structured40h_work.py -text
 /src/stats/structured40h_worker.py -text
+/src/stats/subspace_fusion41x.py -text
 /src/stats/synthetic_meg_qualification.py -text
 /src/stats/synthetic_meg_reporting.py -text
 /src/stats/tempered_diagnostics.py -text
