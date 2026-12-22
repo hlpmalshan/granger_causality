@@ -94,6 +94,16 @@
 /experiments/experiment_41p/__main__.py -text
 /experiments/experiment_41q/__init__.py -text
 /experiments/experiment_41q/__main__.py -text
+/experiments/experiment_41r/__init__.py -text
+/experiments/experiment_41r/__main__.py -text
+/experiments/experiment_41s/__init__.py -text
+/experiments/experiment_41s/__main__.py -text
+/experiments/experiment_41t/__init__.py -text
+/experiments/experiment_41t/__main__.py -text
+/experiments/experiment_41u/__init__.py -text
+/experiments/experiment_41u/__main__.py -text
+/experiments/experiment_41v/__init__.py -text
+/experiments/experiment_41v/__main__.py -text
 /experiments/monitor_36d_360100_and_valfix.py -text
 /experiments/monitor_experiment_36c.py -text
 /experiments/repair_38b_oracle_reporting.py -text
@@ -195,6 +205,7 @@
 /src/stats/anchor40f_workflow.py -text
 /src/stats/anchored41.py -text
 /src/stats/anchored41_study.py -text
+/src/stats/attribution_report41v.py -text
 /src/stats/bas38_checkpoints.py -text
 /src/stats/bas38_execution.py -text
 /src/stats/bas38_figures.py -text
@@ -231,6 +242,7 @@
 /src/stats/compact84_reporting.py -text
 /src/stats/compact84_support.py -text
 /src/stats/compact84_workflow.py -text
+/src/stats/conditional_information41t.py -text
 /src/stats/cv40_execution.py -text
 /src/stats/cv40_jobs.py -text
 /src/stats/cv40_reporting.py -text
@@ -241,6 +253,7 @@
 /src/stats/debiasing_operator_geometry.py -text
 /src/stats/debiasing_operator_reporting.py -text
 /src/stats/debiasing_operator_workflow.py -text
+/src/stats/directional_amplitude41r.py -text
 /src/stats/dntk38_case.py -text
 /src/stats/dntk38_decision.py -text
 /src/stats/dntk38_execution.py -text
@@ -407,6 +420,8 @@
 /src/stats/ncyw38_validation.py -text
 /src/stats/ncyw38_worker.py -text
 /src/stats/ncyw38_workflow.py -text
+/src/stats/nuisance_amplitude41s.py -text
+/src/stats/observed_amplitude41v.py -text
 /src/stats/observed_information_fd.py -text
 /src/stats/observed_information_reporting.py -text
 /src/stats/observed_information_valfix.py -text
@@ -462,6 +477,7 @@
 /src/stats/pm40_worker.py -text
 /src/stats/pm40_workflow.py -text
 /src/stats/portable_40e_runtime.py -text
+/src/stats/posterior_moments41u.py -text
 /src/stats/priority38m_cli.py -text
 /src/stats/priority38m_decision.py -text
 /src/stats/priority38m_evidence.py -text
