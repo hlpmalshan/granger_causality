@@ -1,0 +1,43 @@
+{
+  "experiment": "41A",
+  "rho": [0.0, 0.95],
+  "stages": {
+    "smoke": {"small": [410100]},
+    "pilot": {"archived": [370121], "large": [410110]},
+    "confirmation": {"archived": [370122, 370123], "large": [410111, 410112]}
+  },
+  "generated": {"small": [8, 16, 160, 2], "large": [84, 60, 240, 5]},
+  "archive_sweeps": [0, 3, 5, 10, 20, 30, 50],
+  "generated_sweeps": [0, 1, 3],
+  "master_seed": 410101,
+  "matched_random_supports": 3,
+  "tolerance": 1e-10,
+  "information_steps": [0.001, 0.0005],
+  "information_agreement": 0.05,
+  "scale_geometry_artifact": "data_380100_0",
+  "lag_extension": "repeat_lag2_range",
+  "theta_seed_offset": 3882000,
+  "B_scales": [0.45, 0.25, 0.15],
+  "Q_scalar": 0.5,
+  "R_scalar": 0.6,
+  "source_files": [
+    "src/stats/fwl40_jobs.py",
+    "src/stats/ov40_jobs.py",
+    "src/stats/trajectory40_fit.py",
+    "src/stats/trajectory40_workflow.py",
+    "src/stats/rhoc38_data.py",
+    "src/stats/gp_ard_diagnostics.py",
+    "src/ssm/gp_ard_simulation.py",
+    "src/ssm/ssm_varx_p_simulator.py",
+    "src/ssm/pm40_moments.py",
+    "src/ssm/pm40_initialization.py",
+    "src/ssm/ov40_group.py",
+    "src/ssm/ov40_innovations.py",
+    "src/ssm/fwl40_moments.py",
+    "src/ssm/restart38_kalman.py",
+    "src/ssm/ncyw38_likelihood.py",
+    "src/ssm/trfb38_basis.py",
+    "src/ssm/bq38_moments.py",
+    "src/ssm/qshrink38_covariance.py"
+  ]
+}

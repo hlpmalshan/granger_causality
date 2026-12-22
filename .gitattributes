@@ -56,6 +56,18 @@
 /experiments/experiment_40f_conditional_nuisance_anchor_selection.py -text
 /experiments/experiment_40g_recurrent_step_size_trajectories.py -text
 /experiments/experiment_40h_structured_recurrent_adaptation.py -text
+/experiments/experiment_41a/__init__.py -text
+/experiments/experiment_41a/__main__.py -text
+/experiments/experiment_41a/config.json -text
+/experiments/experiment_41b/__main__.py -text
+/experiments/experiment_41c/__main__.py -text
+/experiments/experiment_41d/__main__.py -text
+/experiments/experiment_41e/__main__.py -text
+/experiments/experiment_41f/__main__.py -text
+/experiments/experiment_41g/__main__.py -text
+/experiments/experiment_41h/__main__.py -text
+/experiments/experiment_41i/__main__.py -text
+/experiments/experiment_41i/report.py -text
 /experiments/monitor_36d_360100_and_valfix.py -text
 /experiments/monitor_experiment_36c.py -text
 /experiments/repair_38b_oracle_reporting.py -text
@@ -91,7 +103,9 @@
 /src/ssm/high_recall_screens.py -text
 /src/ssm/hybrid_gp_refit.py -text
 /src/ssm/intg38_model.py -text
+/src/ssm/joint41f.py -text
 /src/ssm/long38_continuation.py -text
+/src/ssm/marginal41.py -text
 /src/ssm/meg_leadfield_assets.py -text
 /src/ssm/meg_observation_geometry.py -text
 /src/ssm/multiscore_refit.py -text
@@ -130,6 +144,8 @@
 /src/ssm/trfb38_basis.py -text
 /src/ssm/trfb38_joint_mstep.py -text
 /src/ssm/trfb38_model.py -text
+/src/ssm/variational41.py -text
+/src/ssm/variational41_reference.py -text
 /src/ssm/vb_ard_bq_continuation.py -text
 /src/ssm/vb_fixed_point_adjoint.py -text
 /src/ssm/vb_fixed_point_data_tangent.py -text
@@ -150,6 +166,8 @@
 /src/stats/anchor40f_reporting.py -text
 /src/stats/anchor40f_worker.py -text
 /src/stats/anchor40f_workflow.py -text
+/src/stats/anchored41.py -text
+/src/stats/anchored41_study.py -text
 /src/stats/bas38_checkpoints.py -text
 /src/stats/bas38_execution.py -text
 /src/stats/bas38_figures.py -text
@@ -274,6 +292,8 @@
 /src/stats/gp_nonvar_simulation.py -text
 /src/stats/gp_nonvar_support.py -text
 /src/stats/gp_nonvar_worker.py -text
+/src/stats/greedy41.py -text
+/src/stats/greedy41_study.py -text
 /src/stats/h40_checkpoint_compatibility.py -text
 /src/stats/hb39_complete.py -text
 /src/stats/hb39_execution.py -text
@@ -314,6 +334,8 @@
 /src/stats/intg38_validation.py -text
 /src/stats/intg38_worker.py -text
 /src/stats/intg38_workflow.py -text
+/src/stats/joint41f_report.py -text
+/src/stats/joint41f_study.py -text
 /src/stats/joint_edge_curvature.py -text
 /src/stats/joint_edge_diagnosis_reporting.py -text
 /src/stats/joint_edge_diagnosis_workflow.py -text
@@ -328,6 +350,8 @@
 /src/stats/long38_validation.py -text
 /src/stats/long38_worker.py -text
 /src/stats/long38_workflow.py -text
+/src/stats/marginal41_checks.py -text
+/src/stats/marginal41_study.py -text
 /src/stats/meg_leadfield_qualification.py -text
 /src/stats/meg_leadfield_reporting.py -text
 /src/stats/multiscore_audit.py -text
@@ -459,6 +483,8 @@
 /src/stats/reduced_estimator_uq.py -text
 /src/stats/reduced_estimator_uq_reporting.py -text
 /src/stats/reduced_estimator_uq_workflow.py -text
+/src/stats/regularization41h.py -text
+/src/stats/regularization41i.py -text
 /src/stats/restart38_execution.py -text
 /src/stats/restart38_parallel.py -text
 /src/stats/restart38_production.py -text
@@ -496,6 +522,10 @@
 /src/stats/scale84_smoke.py -text
 /src/stats/scale84_support.py -text
 /src/stats/scale84_workflow.py -text
+/src/stats/sparse41_checks.py -text
+/src/stats/sparse41_geometry.py -text
+/src/stats/sparse41_report.py -text
+/src/stats/sparse41_study.py -text
 /src/stats/spgp38_coverage.py -text
 /src/stats/spgp38_data.py -text
 /src/stats/spgp38_execution.py -text
@@ -568,6 +598,10 @@
 /src/stats/trfb38_validation.py -text
 /src/stats/trfb38_worker.py -text
 /src/stats/trfb38_workflow.py -text
+/src/stats/trials41g.py -text
+/src/stats/variational41_checks.py -text
+/src/stats/variational41_joint.py -text
+/src/stats/variational41_study.py -text
 /src/utils/adjoint_validation_guard.py -text
 /src/utils/align38_environment.py -text
 /src/utils/bas38_environment.py -text
